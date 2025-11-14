@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi serie favorita</title>
+    <link rel="stylesheet" href="CSS/Style.css">
+
+</head>
+<body>
+    <header>
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-icon">&#9776;</label>
+        <nav class="nav-links">
+            <ul>
+                <li><a class= "textoboton" href="index.html">Home</a></li>
+                <li><a class= "textoboton"  href="Personajes.html">Personajes</a></li>
+                <li><a class= "textoboton" href="Temporadas.html">Temporadas</a></li>
+                <li><a class= "textoboton" href="Contacto.html">Contacto</a></li>
+            </ul>
+
+        </nav>
+    </header>
+    <main class="main">
+    <h1 class="titulo"> Mi serie favorita</h1>
+
+        <div class="contenedor">
+         <div class="contenedorfoto">
+             <img src="Imagenes/foto bek de la serie you.jpg" alt="Melina Bek" class="fotopersonal">
+         </div>
+         <div class="contenedorparrafos">
+             <p class="parrafotexto tipoletra"> La serie "You" mezcla suspenso, romance y misterio de una forma que engancha desde el primer capítulo. Te mete en la mente del protagonista y cada episodio tiene giros que sorprenden. Beck es una de las protagonistas y mi favorita, por eso la elegí para la imagen.</p>
+         </div>
+        </div>
+    </main>
+    <footer>
+        <p class="pfooter">Autor: Melina Palacio 2025 - Derechos Reservados</p>
+    </footer>
+    
+    <script>
+        // Cerrar menú hamburguesa al hacer click en un enlace
+        document.querySelectorAll('header nav.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('menu-toggle').checked = false;
+            });
+        });
+    </script>
+</body>
+</html>

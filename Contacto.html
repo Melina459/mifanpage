@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi serie favorita</title>
+    <link rel="stylesheet" href="CSS/Style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="validacion.js"></script>
+
+</head>
+<body>
+    <header>
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-icon">&#9776;</label>
+        <nav class="nav-links"> 
+            <ul>
+                <li><a class= "textoboton" href="index.html">Home</a></li>
+                <li><a class= "textoboton"  href="Personajes.html">Personajes</a></li>
+                <li><a class= "textoboton" href="Temporadas.html">Temporadas</a></li>
+                <li><a class= "textoboton" href="Contacto.html">Contacto</a></li>
+            </ul>
+
+        </nav>
+    </header>
+    <main class="main">
+    <h1 class="titulo"> Deja tus comentarios sobre la serie </h1>
+
+    <div class="form-center">
+        <form id="formulario" action="melpalacio@uade.edu.ar">
+         <div class="contenedorformulario">
+          <label for="fname">Nombre:</label><br>
+          <input type="text" id="fname" name="fname" placeholder="Tu Nombre"><br>
+
+          <label for="lname">Mail:</label><br>
+          <input type="text" id="lname" name="email" placeholder="tumail@ejemplo.com"><br><br>
+
+          <label for="comentario">Comentario:</label><br>
+          <textarea id="comentario" name="comentario" cols="20" rows="10" placeholder="Deja tu mensaje aquí..."></textarea><br>
+
+          <input type="submit" value="Enviar" class="boton">
+    </div>
+</form>
+
+    </div>
+    </main>
+<footer>
+ <p class="pfooter"> Autor: Melina Palacio 2025 - Derechos Reservados</p>
+</footer>
+</body>
+</html>

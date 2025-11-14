@@ -1,0 +1,509 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: #f4eaea;  
+    color: #430000;          
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;     
+    padding-top: 100px;    
+}
+
+p{
+    color: #b30000;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.fotopersonal{
+    width: 55%;
+    height: auto;
+    padding: 10px auto;
+    border: solid 3px #5c0000;
+    border-radius: 8px;
+    margin: 30px;
+    background-color: #fff5f5;
+    transform: scale(1.05);
+    box-shadow: 0 0 10px #ff4c4c;
+    transition: transform 0.6s ease, box-shadow 0.6s ease;
+}
+.fotopersonal:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #ff4c4c;
+    cursor: pointer;
+}
+
+header{
+    width: 100%;
+    background-color: #8b1e1e; 
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 10px 0 30px 0;
+    position: fixed;
+}
+
+.parrafotexto{
+    color: #5c0000;
+    background-color: #fff5f5;
+    padding: 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 26px;
+    line-height: 1.6;
+    box-shadow: 0 0 15px rgba(255, 76, 76, 0.6);
+}
+
+.main {
+    flex: 1;               
+    margin-bottom: 24px;
+    min-height: calc(100vh - 140px); 
+}
+
+.tipoletra{
+    font-family: 'Merriweather', serif;
+}
+
+.titulo{
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Merriweather', serif;
+    color: #5c0000;
+    text-shadow: 0 0 15px rgba(255, 76, 76, 0.5);
+    margin: 30px 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-wrap: wrap;
+    list-style: none; 
+    padding: 0; 
+    margin: 0; 
+}
+
+nav ul li{
+    width: 100px;
+    height: 20px;
+    background-color:#8b1e1e; 
+    padding: 8px;
+    margin: 15px;
+    font-size: 16px;
+}
+
+.textoboton{
+    color: #f3e6e6;
+    text-decoration: none;
+}
+.textoboton:hover{
+    color:  #ffcccc;
+}
+
+.contenedor{
+    display: flex;
+    padding: 10px;
+    margin: 20px auto;
+    max-width: 1000px;
+    justify-content: center;  
+    align-items: center;      
+    gap: 30px;                 
+}
+
+.contenedorfoto{
+    width: 50%;
+    padding: 5px;
+    border-radius: 8px;
+    box-shadow: 10px #660000;
+    display: flex;              
+    justify-content: center;    
+    align-items: center; 
+    height: 400px;        
+}
+
+.contenedorpersonajes{
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 30px;                      
+    max-width: 1000px;
+    margin: 20px auto 60px auto; 
+    padding-bottom: 40px;         
+    min-height: 70vh;             
+}
+
+.personaje {
+    background-color: #fff5f5;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #5c0000;
+}
+
+.personaje img {
+    width: 100%;
+    height: auto;
+    border: solid 3px #5c0000;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    width: 100%;
+    height: 200px;     
+    object-fit: cover;  
+    border-radius: 8px;
+}
+
+.personaje img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ff4c4c;
+    cursor: pointer;
+}
+
+.personaje p {
+    color: #430000;
+    font-size: 16px;
+}
+
+.contenedorparrafos{
+    width: 50%;
+    padding: 20px;
+    border-radius: 8px;
+    color: #430000;
+    display: flex;              
+    justify-content: center;    
+    align-items: center;  
+    max-width: 90%;
+    text-align: justify;
+}
+.contenedorfoto, 
+.contenedorparrafos {
+    flex: 1; 
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+    height: 450px; 
+}
+
+.contenedortemporadas {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    margin: 20px 0;
+    text-align: center;    
+}
+
+.temporadas-lista{
+    display: flex;
+    justify-content: center;
+    gap: 20px;                
+    padding: 10px 0;          
+    list-style: none;           
+    margin: 20px 0;  
+    color: #ff4c4c;
+}
+
+.temporadas-lista a {
+    color:#5c0000;            
+    text-decoration: underline;
+    font-weight: bold;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.contenedortemporadas p {
+    color: #b30000;     
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.temporadas-lista a:hover {
+    color: black;          
+    text-decoration: underline;
+}
+
+.masinfo{
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+    color: #b30000;
+}
+
+.video {
+  width: 80%;
+  max-width: 560px;
+  height: auto;
+  aspect-ratio: 16/9;
+  border: 3px solid #5c0000;
+  border-radius: 8px;
+}
+
+/* FORMULARIO */
+.form-center {
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    width: 100%;         
+    margin-top: 20px;    
+}
+
+.contenedorformulario {
+    background-color: #fff5f5;
+    width: 550px;
+    max-width: 95%;
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0 0 25px rgba(255, 76, 76, 0.25);
+    text-align: center;
+    border: 1px solid #5c0000;
+}
+
+.contenedorformulario label {
+    color: #b30000;
+    font-weight: bold;
+    display: block;
+    font-size: 18px;
+    margin-top: 8px;    
+    margin-bottom: 4px;
+    text-align: center;
+}
+
+.contenedorformulario input,
+.contenedorformulario textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    background-color: #ffecec;  
+    color: #430000;            
+    border-radius: 6px;
+    border: 1px solid #8b1e1e;
+    outline: none;
+    transition: box-shadow 0.3s ease, background-color 0.3s ease;
+    font-family: inherit;
+}
+
+.contenedorformulario input:focus,
+.contenedorformulario textarea:focus {
+    background-color: #ffe0e0;      
+    box-shadow: 0 0 8px rgba(255, 76, 76, 0.4);
+}
+
+input[type="submit"] {
+    background-color: #b30000;
+    color: #fff;
+    font-weight: bold;
+    font-size: 17px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    width: 100%;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #ff4c4c;
+    color: #5c0000;
+    box-shadow: 0 0 12px rgba(255, 76, 76, 0.6);
+}
+
+/* Footer */
+footer{
+    background-color: #8b1e1e;
+    text-align: center;
+    color: white;
+    margin: 0; 
+    padding: 12px 0;  
+    font-size: 14px;
+    width: 100%;
+    margin-top: auto;
+}
+.pfooter{
+    font-size: 14px;
+    color:#f3e6e6;
+}
+
+/* Menú hamburguesa */
+#menu-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: #660000;
+    position: absolute;
+    top: 15px;
+    right: 20px;
+}
+
+/* ================================
+   MEDIA QUERIES - RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+
+    body {
+        padding-top: 50px; 
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    nav.nav-links {
+        display: none;
+        flex-direction: column;
+        background-color: #8b1e1e;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+        border: 1px solid #ff4c4c;
+        border-radius: 5px;
+    }
+
+    #menu-toggle:checked + .menu-icon + nav.nav-links {
+        display: flex;
+    }
+
+    nav a {
+        padding: 10px;
+        border-bottom: 1px solid #ff4c4c;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .contenedor {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: center;
+    }
+
+    .contenedorfoto,
+    .contenedorparrafos {
+        flex: unset;
+        width: 95%;
+        height: auto;
+    }
+
+    .fotopersonal {
+        width: 80%;
+        max-width: 100%;
+        height: auto;
+        margin: 15px 0;
+    }
+
+    .parrafotexto {
+        width: 98%;
+        max-width: 98%;
+        font-size: clamp(16px, 4.5vw, 22px);
+        line-height: 1.6;
+        margin: 0 auto 20px;
+        text-align: justify;
+    }
+
+    .titulo {
+        font-size: clamp(20px, 6vw, 32px);
+        margin-top: 10px; 
+    }
+
+    header {
+        padding-bottom: 15px;
+        background-color: transparent; 
+    }
+
+    .temporadas-lista {
+        display: none;
+    }
+
+    footer {
+        font-size: 12px;
+        padding: 10px;
+    }
+    .pfooter{
+        font-size: 12px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    body {
+        padding-top: 40px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    header {
+        padding-bottom: 10px;
+        background-color: transparent;
+    }
+
+    .contenedorpersonajes {
+        grid-template-columns: 1fr;
+        gap: 30px;        
+        margin-top: 25px;   
+        margin-bottom: 40px;
+        padding: 15px;    
+    }
+
+    .personaje {
+        padding: 18px;      
+        font-size: 6px;
+    }
+
+    .personaje p {
+        font-size: 12px;   
+        line-height: 1.4;
+    }
+
+
+    .fotopersonal {
+        max-width: 98%;
+        height: auto;
+        margin: 0;
+    }
+
+    .parrafotexto {
+        max-width: 100%;
+        font-size: clamp(14px, 3.5vw, 22px);
+        line-height: 1.5;
+        margin: 0;
+    }
+    .form-center {
+        width: 100%;
+        padding: 0;
+        margin-top: 10px;
+    }
+
+    .contenedorformulario {
+        width: 100%;
+        max-width: 100%;
+        padding: 22px 10px;
+        margin: 10px 0 20px;
+        border-radius: 10px;
+    }
+    footer {
+        font-size: 10px;
+        padding: 2px;
+    }
+    .pfooter{
+        font-size: 10px;
+    }
+}
